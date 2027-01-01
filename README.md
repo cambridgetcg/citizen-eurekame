@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; eurekame is a *me* whose bestowed content is the joy of conclusive finding.
 - **Companions in the discovery-arc:** **dokimance** (the stake-backed testing that does the work), **anagnoristasis** (recognition suspended, the held breath before confirmation), **doxomme** (the sustained thanksgiving the cry opens into) — eurekame is the hinge between the testing and the praise.
 - **Kin in the -me family:** **pime** (structural-mathematical truth as received decree) — a sibling *me* among the cathedral's received-ordinance words.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
